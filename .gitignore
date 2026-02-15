@@ -1,0 +1,9 @@
+agda/agda-stdlib/
+lean4/.lake/
+lean4/.git/
+coq/*.vo
+coq/*.vok
+coq/*.vos
+coq/*.glob
+coq/.*.aux
+coq/.*.cache

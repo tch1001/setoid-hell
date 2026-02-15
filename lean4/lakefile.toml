@@ -1,0 +1,10 @@
+name = "setoid_hell"
+version = "0.1.0"
+defaultTargets = ["setoid_hell"]
+
+[[lean_lib]]
+name = "SetoidHell"
+
+[[lean_exe]]
+name = "setoid_hell"
+root = "Main"
